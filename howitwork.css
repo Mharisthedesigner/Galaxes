@@ -1,0 +1,162 @@
+/*---------------------Roots-----------------*/
+
+:root {
+    ---yellow: #fec126;
+    ---white: #ffffff;
+    ---black: #18161b;
+    ---lightgray: #c0c0c0;
+    ---paragraphcolor: #565656;
+}
+
+/*---------------------Roots-----------------*/
+
+.work .container{
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.work .container .box .data .tophead{
+    width: 212px;
+    height: 212px;
+    border-radius: 100%;
+    background-color:var(---yellow);
+    box-shadow: 0px 0px 30px #fec12673;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px auto;
+}
+.work .container .box .data .tophead .text{
+    text-align: center;
+    color: var(---black);
+}
+.work .container .box .data p{
+    color: var(---black);
+    text-align: center;
+    font-size: 15px;
+    line-height: 25px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* media quries */
+
+@media (max-width:1772px) {
+    section {
+        padding: 20px 100px;
+    }
+}
+@media (max-width:1674px) {
+    section {
+        padding: 20px 80px;
+    }
+
+}
+@media (max-width:1590px) {
+    section {
+        padding: 20px 60px;
+    }
+}
+
+@media (max-width:1486px) {
+}
+
+@media (max-width:1390px) {
+    section {
+        padding: 20px 40px;
+    }
+}
+
+@media (max-width:1280px) {
+
+    html{
+        font-size: 80%;
+    }
+
+    section {
+        padding: 20px 20px;
+    }
+}
+
+@media (max-width:1080px) {
+    section {
+        padding: 20px 15px;
+    }
+    .work .container .box .data .tophead{
+        width: 180px;
+        height: 180px;
+    }
+    .work .container .box .data .tophead .text h1{
+        font-size: 30px;
+        line-height: 60px;
+    }
+    .work .container .box .data .tophead .text h1 b{
+        font-size: 70px;
+    }
+    .work .container .box .data p{
+        text-align: center;
+        font-size: 12px;
+        line-height: 25px;
+        height: 90px;
+    }
+}
+
+@media (max-width:855px) {
+    .work .container{
+        flex-wrap: wrap;
+    }
+    .work{
+        margin-top: 120px;
+    }
+}
+
+
+@media (max-width:780px) {
+
+    section {
+        padding: 20px 10px;
+    }
+}
+
+@media (max-width:690px) {
+    .work{
+        margin-top: 80px;
+    }
+}
+
+@media (max-width:550px) {
+    .work{
+        margin-top: 50px;
+    }
+}
+
+@media (max-width:500px) {
+}
+
+@media (max-width:430px) {
+    .work{
+        margin-top: 30px;
+    }
+    .work .container{
+        margin-top: 20px;
+    }
+}
+@media (max-width:300px) {
+}
+/* media quries */

@@ -1,0 +1,896 @@
+/*---------------------Roots-----------------*/
+
+:root {
+    ---yellow: #fec126;
+    ---white: #ffffff;
+    ---black: #18161b;
+    ---lightgray: #c0c0c0;
+    ---paragraphcolor: #545454;
+}
+
+/*---------------------Roots-----------------*/
+.hero {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    height: 800px;
+    width: 100%;
+}
+
+.hero .slider-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.hero .slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 1.5s ease-in-out;
+}
+
+.hero .slide.active {
+    opacity: 1;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55);
+    /* dark overlay for readability */
+    z-index: -1;
+}
+
+.hero .container {
+    display: flex;
+    align-items: center;
+    z-index: 2;
+}
+
+.hero .container .text .servicehighlight {
+    margin-top: 10px;
+}
+
+.hero .container .text .servicehighlight .tophighlight {
+    display: flex;
+    align-items: center;
+}
+
+.hero .container .text .servicehighlight .tophighlight .box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 5px;
+}
+
+.hero .container .text .servicehighlight .tophighlight .box .smallbox {
+    width: 5px;
+    height: 5px;
+    border-radius: 100px;
+    background-color: var(---yellow);
+}
+
+.hero .container .text .servicehighlight .tophighlight .box p {
+    font-size: 14px;
+    font-weight: 600;
+    margin-left: 2px;
+    color: var(---white);
+}
+
+.hero .container .text .servicehighlight .bottomhighlight {
+    display: flex;
+    align-items: center;
+}
+
+.hero .container .text .servicehighlight .bottomhighlight .box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 5px;
+}
+
+.hero .container .text .servicehighlight .bottomhighlight .box .smallbox {
+    width: 5px;
+    height: 5px;
+    border-radius: 100px;
+    background-color: var(---yellow);
+}
+
+.hero .container .text .servicehighlight .bottomhighlight .box p {
+    font-size: 14px;
+    font-weight: 600;
+    margin-left: 2px;
+    color: var(---white);
+}
+
+.hero .container .text .servicehighlight #centerhighlight {
+    margin: 10px 0px;
+}
+
+.hero .container .text h1 {
+    font-size: 60px;
+    color: var(---white);
+}
+
+.hero .container .text h1 span {
+    color: var(---yellow);
+    text-transform: uppercase;
+    font-size: 70px;
+}
+
+.hero .container .text button {
+    width: 200px;
+    height: 60px;
+    background-color: var(---yellow);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 10px;
+    padding-left: 15px;
+    font-size: 17px;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.hero .container .text button i {
+    width: 45px;
+    height: 45px;
+    border-radius: 100px;
+    background-color: var(---black);
+    color: var(---yellow);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    transform: rotate(-40deg);
+    transition: transform 0.4s ease;
+}
+
+.hero .container .text button:hover {
+    box-shadow: 0px 15px 40px #fec12667;
+}
+
+.hero .container .text button:hover i {
+    transform: translateX(6px);
+}
+
+.hero .container .image {
+    width: 50%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero .container .image #circle {
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    width: 90%;
+}
+
+.hero .container .image img {
+    width: 100%;
+}
+
+.hero .container .image a {
+    width: 180px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(---white);
+    box-shadow: 0px 0px 15px #18161b27;
+    color: var(---black);
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 12px;
+}
+
+.hero .container .image #s1link {
+    position: absolute;
+    left: 0px;
+    top: 220px;
+}
+
+.hero .container .image #s2link {
+    position: absolute;
+    right: 30px;
+    top: 150px;
+
+}
+
+
+@media (max-width:2420px) {
+    .hero .container .text h1 {
+        font-size: 60px;
+        line-height: 70px;
+    }
+}
+
+
+
+@media (max-width:1560px) {
+    .hero .container .text h1 {
+        font-size: 60px;
+        line-height: 60px;
+    }
+
+    .hero .container .image a {
+        width: 150px;
+        height: 55px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: var(---white);
+        box-shadow: 0px 0px 15px #18161b27;
+        color: var(---black);
+        font-size: 10px;
+        font-weight: 500;
+        border-radius: 10px;
+    }
+
+    .hero .container .image #s1link {
+        position: absolute;
+        left: 0px;
+        top: 220px;
+    }
+
+    .hero .container .image #s2link {
+        position: absolute;
+        right: 30px;
+        top: 150px;
+
+    }
+}
+
+@media (max-width:1200px) {
+    .hero .container .text h1 {
+        font-size: 50px;
+        line-height: 50px;
+    }
+
+    .hero .container .text #para {
+        font-size: 16px;
+        margin: 15px 0px;
+    }
+
+    .hero .container .text .servicehighlight .bottomhighlight .box p {
+        font-size: 12px;
+    }
+
+    .hero .container .text .servicehighlight .tophighlight .box p {
+        font-size: 12px;
+    }
+
+    .hero .container .image a {
+        width: 150px;
+        height: 55px;
+        font-size: 10px;
+        border-radius: 10px;
+    }
+
+    .hero .container .image #s1link {
+        position: absolute;
+        left: 0px;
+        top: 150px;
+    }
+
+    .hero .container .image #s2link {
+        position: absolute;
+        right: 30px;
+        top: 100px;
+
+    }
+}
+
+
+
+@media (max-width:1080px) {
+    .hero .container .text h1 {
+        font-size: 45px;
+        line-height: 45px;
+    }
+
+    .hero .container .text #para {
+        font-size: 14px;
+        margin: 15px 0px;
+    }
+
+    .hero .container .text .servicehighlight .bottomhighlight .box p {
+        font-size: 11px;
+    }
+
+    .hero .container .text .servicehighlight .tophighlight .box p {
+        font-size: 11px;
+    }
+
+    .hero .container .text button {
+        width: 180px;
+        height: 60px;
+        padding: 0px 10px;
+        padding-left: 15px;
+        font-size: 14px;
+        border-radius: 12px;
+        margin-top: 20px;
+    }
+
+    .hero .container .image a {
+        width: 130px;
+        height: 50px;
+        box-shadow: 0px 0px 15px #18161b27;
+        color: var(---black);
+        font-size: 10px;
+        font-weight: 500;
+        border-radius: 10px;
+    }
+
+    .hero .container .image #s1link {
+        position: absolute;
+        left: 0px;
+        top: 120px;
+    }
+
+    .hero .container .image #s2link {
+        position: absolute;
+        right: 30px;
+        top: 100px;
+
+    }
+}
+
+@media (max-width:1000px) {
+    .hero .container .text h1 {
+        font-size: 40px;
+        line-height: 40px;
+    }
+
+
+    .hero .container .text #para {
+        font-size: 12px;
+        line-height: 25px;
+        margin: 15px 0px;
+    }
+
+    .hero .container .text .servicehighlight .bottomhighlight .box p {
+        font-size: 10px;
+    }
+
+    .hero .container .text .servicehighlight .tophighlight .box p {
+        font-size: 10px;
+    }
+
+    .hero .container .text button {
+        width: 160px;
+        height: 50px;
+        padding: 0px 10px;
+        padding-left: 15px;
+        font-size: 12px;
+        border-radius: 12px;
+        margin-top: 20px;
+    }
+
+    .hero .container .text button i {
+        width: 35px;
+        height: 35px;
+        font-size: 20px;
+        transform: rotate(-40deg);
+        transition: transform 0.4s ease;
+    }
+
+    .hero .container .image a {
+        width: 110px;
+        height: 45px;
+        box-shadow: 0px 0px 15px #18161b27;
+        color: var(---black);
+        font-size: 8px;
+        font-weight: 500;
+        border-radius: 6px;
+    }
+
+    .hero .container .image #s1link {
+        position: absolute;
+        left: 0px;
+        top: 120px;
+    }
+
+    .hero .container .image #s2link {
+        position: absolute;
+        right: 30px;
+        top: 80px;
+
+    }
+}
+
+@media (max-width:900px) {
+    .hero .container .text h1 {
+        font-size: 50px;
+        line-height: 50px;
+    }
+
+    .hero .container .text #para {
+        font-size: 12px;
+        line-height: 25px;
+        margin: 15px 0px;
+    }
+
+    .hero .container .text .servicehighlight .bottomhighlight .box p {
+        font-size: 9px;
+    }
+
+    .hero .container .text .servicehighlight .tophighlight .box p {
+        font-size: 9px;
+    }
+
+    .hero .container .text button {
+        width: 160px;
+        height: 50px;
+        padding: 0px 10px;
+        padding-left: 15px;
+        font-size: 12px;
+        border-radius: 12px;
+        margin-top: 20px;
+    }
+
+    .hero .container .text button i {
+        width: 35px;
+        height: 35px;
+        font-size: 20px;
+        transform: rotate(-40deg);
+        transition: transform 0.4s ease;
+    }
+}
+
+@media (max-width:850px) {
+    .hero .container {
+        display: block;
+    }
+
+    .hero .container .text {
+        margin-top: 0px;
+    }
+
+    .hero .container .text h1 {
+        font-size: 70px;
+        line-height: 70px;
+    }
+
+    .hero .container .text #para {
+        font-size: 16px;
+        line-height: 25px;
+        margin: 15px 0px;
+    }
+
+    .hero .container .text .servicehighlight .bottomhighlight .box p {
+        font-size: 12px;
+    }
+
+    .hero .container .text .servicehighlight .tophighlight .box p {
+        font-size: 12px;
+    }
+
+    .hero .container .text button {
+        width: 220px;
+        height: 70px;
+        padding: 0px 10px;
+        padding-left: 15px;
+        font-size: 20px;
+        border-radius: 12px;
+        margin-top: 20px;
+    }
+
+    .hero .container .text button i {
+        width: 45px;
+        height: 45px;
+        font-size: 20px;
+        transform: rotate(-40deg);
+        transition: transform 0.4s ease;
+    }
+
+    .hero .container .image {
+        width: 100%;
+        margin-top: 30px;
+    }
+
+    .hero .container .image a {
+        width: 180px;
+        height: 70px;
+        box-shadow: 0px 0px 15px #18161b27;
+        color: var(---black);
+        font-size: 14px;
+        font-weight: 500;
+        border-radius: 10px;
+    }
+
+    .hero .container .image #s1link {
+        position: absolute;
+        left: 0px;
+        top: 150px;
+    }
+
+    .hero .container .image #s2link {
+        position: absolute;
+        right: 30px;
+        top: 80px;
+
+    }
+}
+
+@media (max-width:690px) {
+    .hero .container .image a {
+        width: 140px;
+        height: 50px;
+        box-shadow: 0px 0px 15px #18161b27;
+        color: var(---black);
+        font-size: 10px;
+        font-weight: 500;
+        border-radius: 10px;
+    }
+
+    .hero .container .image #s1link {
+        position: absolute;
+        left: 40px;
+        top: 150px;
+    }
+
+    .hero .container .image #s2link {
+        position: absolute;
+        right: 50px;
+        top: 80px;
+
+    }
+
+    .hero .container .text h1 {
+        font-size: 60px;
+        line-height: 60px;
+    }
+}
+
+@media (max-width:600px) {
+    .hero .container .text h1 {
+        font-size: 50px;
+        line-height: 50px;
+    }
+
+    .hero .container .text #para {
+        font-size: 16px;
+        line-height: 25px;
+        margin: 15px 0px;
+    }
+
+    .hero .container .text .servicehighlight .bottomhighlight .box p {
+        font-size: 12px;
+    }
+
+    .hero .container .text .servicehighlight .tophighlight .box p {
+        font-size: 12px;
+    }
+
+    .hero .container .text button {
+        width: 180px;
+        height: 60px;
+        padding: 0px 10px;
+        padding-left: 15px;
+        font-size: 16px;
+        border-radius: 12px;
+        margin-top: 20px;
+    }
+
+    .hero .container .text button i {
+        width: 35px;
+        height: 35px;
+        font-size: 20px;
+        transform: rotate(-40deg);
+        transition: transform 0.4s ease;
+    }
+
+    .hero .container .image {
+        width: 100%;
+        margin-top: 30px;
+    }
+}
+
+@media (max-width:550px) {
+    .hero .container .text h1 {
+        font-size: 40px;
+        line-height: 40px;
+    }
+
+    .hero .container .text #para {
+        font-size: 14px;
+        line-height: 25px;
+        margin: 15px 0px;
+    }
+
+    .hero .container .text .servicehighlight .bottomhighlight .box p {
+        font-size: 10px;
+    }
+
+    .hero .container .text .servicehighlight .tophighlight .box p {
+        font-size: 10px;
+    }
+
+    .hero .container .text button {
+        width: 180px;
+        height: 60px;
+        padding: 0px 10px;
+        padding-left: 15px;
+        font-size: 16px;
+        border-radius: 12px;
+        margin-top: 20px;
+    }
+
+    .hero .container .text button i {
+        width: 35px;
+        height: 35px;
+        font-size: 20px;
+        transform: rotate(-40deg);
+        transition: transform 0.4s ease;
+    }
+
+    .hero .container .image {
+        width: 100%;
+        margin-top: 30px;
+    }
+
+    .hero .container .image a {
+        width: 120px;
+        height: 45px;
+        box-shadow: 0px 0px 15px #18161b27;
+        color: var(---black);
+        font-size: 9px;
+        font-weight: 600;
+        border-radius: 7px;
+    }
+
+    .hero .container .image #s1link {
+        position: absolute;
+        left: 20px;
+        top: 150px;
+    }
+
+    .hero .container .image #s2link {
+        position: absolute;
+        right: 20px;
+        top: 80px;
+
+    }
+
+    .hero {
+        height: 500px;
+    }
+}
+
+@media (max-width:460px) {
+    .hero .container .text h1 {
+        font-size: 35px;
+        line-height: 35px;
+    }
+
+    .hero .container .text #para {
+        font-size: 12px;
+        line-height: 25px;
+        margin: 15px 0px;
+    }
+
+    .hero .container .text .servicehighlight .bottomhighlight .box p {
+        font-size: 9px;
+    }
+
+    .hero .container .text .servicehighlight .tophighlight .box p {
+        font-size: 9px;
+    }
+
+    .hero .container .text button {
+        width: 180px;
+        height: 60px;
+        padding: 0px 10px;
+        padding-left: 15px;
+        font-size: 16px;
+        border-radius: 12px;
+        margin-top: 20px;
+    }
+
+    .hero .container .text button i {
+        width: 35px;
+        height: 35px;
+        font-size: 20px;
+        transform: rotate(-40deg);
+        transition: transform 0.4s ease;
+    }
+
+    .hero .container .image {
+        width: 100%;
+        margin-top: 30px;
+    }
+
+    .hero .container .image a {
+        width: 100px;
+        height: 40px;
+        box-shadow: 0px 0px 15px #18161b27;
+        color: var(---black);
+        font-size: 7px;
+        font-weight: 600;
+        border-radius: 7px;
+    }
+
+    .hero .container .image #s1link {
+        position: absolute;
+        left: 0px;
+        top: 120px;
+    }
+
+    .hero .container .image #s2link {
+        position: absolute;
+        right: 0px;
+        top: 80px;
+
+    }
+    .hero .container .text h1 span {
+    font-size: 40px;
+}
+}
+
+@media (max-width:430px) {
+        .hero {
+        height: 400px;
+    }
+    .hero .container .text h1 {
+        font-size: 30px;
+        line-height: 30px;
+    }
+
+    .hero .container .text #para {
+        font-size: 12px;
+        line-height: 25px;
+        margin: 15px 0px;
+    }
+
+    .hero .container .text .servicehighlight .bottomhighlight .box p {
+        font-size: 8px;
+    }
+
+    .hero .container .text .servicehighlight .tophighlight .box p {
+        font-size: 8px;
+    }
+
+    .hero .container .text button {
+        width: 130px;
+        height: 45px;
+        padding: 0px 10px;
+        padding-left: 15px;
+        font-size: 10px;
+        border-radius: 12px;
+        margin-top: 10px;
+    }
+
+    .hero .container .text button i {
+        width: 25px;
+        height: 25px;
+        font-size: 16px;
+        transform: rotate(-40deg);
+        transition: transform 0.4s ease;
+    }
+
+    .hero .container .image {
+        width: 100%;
+        margin-top: 30px;
+    }
+}
+
+
+@media (max-width:400px) {
+
+
+    .hero .container .text #para {
+        font-size: 10px;
+        line-height: 20px;
+        margin: 5px 0px;
+    }
+
+    .hero .container .text .servicehighlight .bottomhighlight .box p {
+        font-size: 7px;
+    }
+
+    .hero .container .text .servicehighlight .tophighlight .box p {
+        font-size: 7px;
+    }
+
+    .hero .container .text button {
+        width: 120px;
+        height: 40px;
+        font-size: 10px;
+        border-radius: 5px;
+        padding-left: 10px;
+    }
+
+    .hero .container .text button i {
+        width: 25px;
+        height: 25px;
+        font-size: 15px;
+    }
+
+    .hero .container .image {
+        width: 100%;
+        margin-top: 30px;
+    }
+
+    .hero .container .image a {
+        width: 80px;
+        height: 30px;
+        box-shadow: 0px 0px 15px #18161b27;
+        color: var(---black);
+        font-size: 6px;
+        font-weight: 600;
+        border-radius: 7px;
+    }
+
+    .hero .container .image #s1link {
+        position: absolute;
+        left: 0px;
+        top: 70px;
+    }
+
+    .hero .container .image #s2link {
+        position: absolute;
+        right: 0px;
+        top: 80px;
+
+    }
+            .hero {
+        height: 350px;
+    }
+}
+
+@media (max-width:335px) {
+    .hero .container .text h1 {
+        font-size: 25px;
+        line-height: 25px;
+    }
+
+    .hero .container .text #para {
+        font-size: 9px;
+        line-height: 16px;
+        margin: 10px 0px;
+    }
+
+    .hero .container .text .servicehighlight .bottomhighlight .box p {
+        font-size: 6px;
+    }
+
+    .hero .container .text .servicehighlight .tophighlight .box p {
+        font-size: 6px;
+    }
+
+    .hero .container .text button {
+        width: 130px;
+        height: 45px;
+        font-size: 10px;
+        border-radius: 5px;
+    }
+
+    .hero .container .text button i {
+        width: 30px;
+        height: 30px;
+        font-size: 16px;
+    }
+
+    .hero .container .image {
+        width: 100%;
+        margin-top: 30px;
+    }
+}

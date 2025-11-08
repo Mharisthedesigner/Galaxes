@@ -1,0 +1,238 @@
+   /*---------------------Roots-----------------*/
+
+   :root {
+       ---yellow: #fec126;
+       ---white: #ffffff;
+       ---black: #18161b;
+       ---lightgray: #c0c0c0;
+       ---paragraphcolor: #565656;
+   }
+
+   /*---------------------Roots-----------------*/
+
+
+   .footer {
+       background-color: var(---black);
+   }
+
+   .footer .container {
+       display: flex;
+       justify-content: space-between;
+       margin: 30px 0px;
+   }
+
+   .footer .container .box {
+       display: block;
+   }
+
+   .footer .container .box h3 {
+       color: var(---white);
+       font-size: 30px;
+       font-weight: 600;
+   }
+
+   .footer .container .box nav a {
+       display: block;
+       color: var(---white);
+       font-size: 20px;
+       line-height: 40px;
+       margin-top: 20px;
+   }
+
+   .footer .container .box nav a:hover {
+       color: var(---yellow);
+   }
+
+   .footer .container .box .social i {
+       color: var(---white);
+       font-size: 20px;
+       width: 40px;
+       height: 40px;
+       background-color: #ffffff23;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       margin: 0px 3px;
+       border-radius: 100px;
+       cursor: pointer;
+   }
+
+   .footer .container .box .social i:hover {
+       color: var(---black);
+       background-color: var(---yellow);
+   }
+
+   .footer .container .box .social {
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       margin-top: 20px;
+   }
+
+   .footer .container .box .footerinput {
+       width: 400px;
+       height: 70px;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       position: relative;
+       margin-top: 20px;
+   }
+
+   .footer .container .box .footerinput input {
+       width: 100%;
+       height: 100%;
+       background-color: transparent;
+       border: 2px solid var(---white);
+       border-radius: 10px 0px 0px 10px;
+       color: var(---white);
+       padding-left: 10px;
+       font-size: 16px;
+   }
+
+   .footer .container .box .footerinput input::placeholder {
+       color: var(---white);
+   }
+
+   .footer .container .box .footerinput button {
+       background-color: var(---white);
+       width: 150px;
+       height: 70px;
+       border-radius: 0px 5px 5px 0px;
+       font-size: 16px;
+       font-weight: 600;
+       cursor: pointer;
+   }
+
+   .footer .container .box .footerinput button:hover {
+       background-color: var(---yellow);
+       color: var(---black);
+   }
+
+   .footer .lastcontainer {
+       display: flex;
+       align-items: center;
+       justify-content: space-between;
+       padding-top: 20px;
+       border-top: 1px solid #ffffff28;
+   }
+
+   .footer .lastcontainer a {
+       color: var(---white);
+       font-size: 16px;
+   }
+
+   .footer .lastcontainer p {
+       color: var(---white);
+       font-size: 16px;
+   }
+
+
+
+
+   @media (max-width:1200px) {
+       .footer .container .box .footerinput {
+           width: 300px;
+           height: 60px;
+           display: flex;
+           margin-top: 20px;
+       }
+
+       .footer .container .footerlogo img {
+           width: 100%;
+       }
+
+       .footer .container .footerlogo {
+           width: 150px;
+       }
+
+       .footer .container .box .footerinput button {
+           height: 60px;
+       }
+
+       .footer .container .box h3 {
+           font-size: 20px;
+       }
+
+       .footer .container .box nav a {
+           font-size: 16px;
+           line-height: 25px;
+           margin-top: 20px;
+       }
+
+       .footer .lastcontainer a {
+           color: var(---white);
+           font-size: 12px;
+       }
+
+       .footer .lastcontainer p {
+           color: var(---white);
+           font-size: 12px;
+       }
+
+       .footer .container {
+           display: flex;
+           justify-content: space-between;
+           margin: 15px 0px;
+       }
+   }
+
+   @media (max-width:850px) {
+       .footer .container {
+           display: block;
+       }
+
+       .footer .container .box .social {
+           justify-content: left;
+           margin-top: 10px;
+       }
+
+       .footer .container .box {
+           margin: 20px 0px;
+       }
+
+       .footer .container .box h3 {
+           font-size: 30px;
+       }
+
+       .footer .container .box .footerinput {
+           width: 100%;
+           height: 70px;
+       }
+
+       .footer .container .box .footerinput button {
+           height: 70px;
+       }
+   }
+
+   @media (max-width:700px) {
+       .lastcontainer {
+           flex-wrap: wrap;
+       }
+   }
+
+   @media (max-width:480px) {
+    .footer .container .footerlogo{
+        width: 200px;
+    }
+       .footer .lastcontainer a {
+           font-size: 10px;
+       }
+
+       .footer .lastcontainer p {
+           font-size: 10px;
+           margin: 5px 0px;
+       }
+
+       .footer .container .box h3 {
+           font-size: 25px;
+       }
+              .footer .container .box .footerinput {
+           width: 100%;
+           height: 60px;
+       }
+
+       .footer .container .box .footerinput button {
+           height: 60px;
+       }
+   }

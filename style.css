@@ -1,0 +1,307 @@
+/*---------------------Fonts-----------------*/
+@import url('https://fonts.cdnfonts.com/css/futura-pt');
+/*---------------------Fonts-----------------*/
+
+/*---------------------Roots-----------------*/
+
+:root {
+    ---yellow: #fec126;
+    ---white: #ffffff;
+    ---black: #18161b;
+    ---lightgray: #c0c0c0;
+}
+
+/*---------------------Roots-----------------*/
+
+/*---------------------Bodys----------------*/
+* {
+    margin: 0px;
+    padding: 0px;
+    border: none;
+    outline: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    box-sizing: border-box;
+    font-family: 'Futura PT', sans-serif;
+}
+
+html {
+    font-size: 100%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 0px;
+}
+
+section {
+    padding: 20px 120px;
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+    background-color: var(---black);
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: var(---black);
+    height: 200px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: var(---yellow);
+}
+
+#smooth-wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+#smooth-content {
+    will-change: transform;
+}
+
+
+/*Arrow*/
+
+/*Arrow*/
+.uppericon {
+    position: fixed;
+    right: 2%;
+    bottom: 15%;
+    color: var(---white);
+    display: none;
+    transition: 0.5s all linear;
+    z-index: 7;
+}
+
+/*Arrow*/
+
+
+/*Arrow*/
+
+/*Whatsapp*/
+.whatsappbox a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.whatsappbox {
+    width: 80px;
+    height: 80px;
+    background-color: var(---white);
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.178);
+    border-radius: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    bottom: 30px;
+    left: 30px;
+    cursor: pointer;
+    z-index: 6;
+}
+
+.whatsappbox:hover {
+    transform: scale(1.1, 1.1);
+    transition: 0.2s all linear;
+}
+
+.whatsappbox img {
+    width: 50%;
+}
+
+/*Whatsapp*/
+
+
+/*Animation*/
+/* Loader Styles */
+#loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(---black);
+    /* fully opaque black */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    transition: transform 2s ease;
+    /* removed opacity transition */
+}
+
+#logo {
+    width: 10%;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    50% {
+        transform: scale(1.1);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Slide out to top */
+#loader.slide-out {
+    transform: translateY(-100%);
+    /* only sliding, no fading */
+    /* no opacity change */
+}
+
+/*Animation*/
+
+
+
+
+
+
+
+
+
+/* media quries */
+
+@media (max-width:5000px) {
+    section {
+        padding: 20px 500px;
+        margin-top: 250px;
+    }
+
+    .hero {
+        margin: 0px;
+    }
+
+    .header {
+        margin-top: 0px;
+    }
+
+    .top-header {
+        margin-top: 0px;
+    }
+}
+
+@media (max-width:2600px) {
+    section {
+        padding: 20px 400px;
+        margin-top: 200px;
+    }
+}
+
+@media (max-width:2300px) {
+    section {
+        padding: 20px 300px;
+        margin-top: 150px;
+    }
+}
+
+@media (max-width:2200px) {
+    section {
+        padding: 20px 200px;
+    }
+}
+
+@media (max-width:1950px) {
+    section {
+        padding: 20px 150px;
+        margin-top: 150px;
+    }
+}
+
+@media (max-width:1772px) {
+    section {
+        padding: 20px 100px;
+    }
+}
+
+@media (max-width:1674px) {
+    section {
+        padding: 20px 80px;
+    }
+
+}
+
+@media (max-width:1590px) {
+    section {
+        padding: 20px 60px;
+    }
+}
+
+@media (max-width:1486px) {
+    .section {
+        margin-top: 100px;
+    }
+}
+
+@media (max-width:1390px) {
+    section {
+        padding: 20px 40px;
+    }
+}
+
+@media (max-width:1280px) {
+
+    html {
+        font-size: 80%;
+    }
+
+    section {
+        padding: 20px 20px;
+    }
+}
+
+@media (max-width:1080px) {
+    section {
+        padding: 20px 15px;
+        margin-top: 60px;
+    }
+
+}
+
+@media (max-width:780px) {
+
+    section {
+        padding: 20px 10px;
+        margin-top: 50px;
+    }
+}
+
+@media (max-width:690px) {}
+
+@media (max-width:550px) {
+    .whatsappbox {
+        width: 60px;
+        height: 60px;
+        bottom: 15px;
+        left: 15px;
+    }
+
+    #logo {
+        width: 10%;
+    }
+}
+
+@media (max-width:500px) {}
+
+@media (max-width:450px) {
+    .section {
+        margin-top: 50px;
+    }
+}
+
+@media (max-width:300px) {}
+
+/* media quries */

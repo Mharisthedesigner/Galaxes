@@ -1,0 +1,212 @@
+   /*---------------------Roots-----------------*/
+
+   :root {
+       ---yellow: #fec126;
+       ---white: #ffffff;
+       ---black: #18161b;
+       ---lightgray: #c0c0c0;
+       ---paragraphcolor: #565656;
+   }
+
+   /*---------------------Roots-----------------*/
+
+   .newsletter {
+       text-align: center;
+   }
+
+   .newsletter .container {
+       background: linear-gradient(90deg, #fec126, #e5ab17);
+       border-radius: 50px;
+       padding: 100px 0px;
+   }
+
+
+   .newsletter h2 {
+       font-size: 70px;
+       letter-spacing: 1px;
+       letter-spacing: -2px;
+       margin-bottom: 10px;
+       color: var(---black);
+   }
+
+   .newsletter #newspara {
+       font-size: 20px;
+       color: var(---black);
+       line-height: 1.6;
+   }
+
+   .newsletter form {
+       margin-top: 40px;
+       display: flex;
+       flex-wrap: wrap;
+       justify-content: center;
+       gap: 10px;
+   }
+
+   .newsletter input[type="email"] {
+       width: 800px;
+       height: 120px;
+       padding: 20px;
+       font-size: 25px;
+       background-color: var(---white);
+       color: var(---black);
+       border-radius: 16px;
+   }
+
+   .newsletter input::placeholder {
+       color: var(---black);
+   }
+
+   .newsletter button {
+       height: 120px;
+       width: 200px;
+       background-color: var(---white);
+       color: var(---black);
+       font-weight: bold;
+       font-size: 20px;
+       border: none;
+       cursor: pointer;
+       border-radius: 12px;
+       transition: 0.3s ease;
+   }
+
+   .newsletter button:hover {
+       background-color: var(---black);
+       color: var(---white);
+   }
+
+   .newsletter-message {
+       margin-top: 20px;
+       font-size: 15px;
+       color: #4caf50;
+   }
+
+
+   /* ✅ Fully responsive */
+   @media (max-width: 1080px) {
+       .newsletter input[type="email"] {
+           width: 600px;
+           height: 120px;
+       }
+   }
+
+   @media (max-width: 870px) {
+       .newsletter input[type="email"] {
+           width: 500px;
+           height: 120px;
+       }
+   }
+
+   @media (max-width: 768px) {
+
+       .newsletter input[type="email"],
+       .newsletter button {
+           width: 100%;
+           height: 70px;
+           margin: 0px 20px;
+       }
+
+       .newsletter input[type="email"] {
+           font-size: 16px;
+       }
+
+       .newsletter h2 {
+           font-size: 70px;
+       }
+
+       .newsletter #newspara {
+           font-size: 16px;
+       }
+   }
+
+   @media (max-width: 600px) {
+
+       .newsletter input[type="email"],
+       .newsletter button {
+           width: 100%;
+           height: 70px;
+           margin: 0px 20px;
+       }
+
+       .newsletter input[type="email"] {
+           font-size: 16px;
+       }
+
+       .newsletter h2 {
+           font-size: 50px;
+       }
+
+       .newsletter #newspara {
+           font-size: 14px;
+       }
+
+       .newsletter .container {
+           padding: 50px 0px;
+       }
+   }
+
+   @media (max-width: 490px) {
+
+       .newsletter input[type="email"],
+       .newsletter button {
+           width: 100%;
+           height: 70px;
+           margin: 0px 20px;
+       }
+
+       .newsletter input[type="email"] {
+           font-size: 14px;
+       }
+
+       .newsletter h2 {
+           font-size: 40px;
+       }
+
+       .newsletter #newspara {
+           font-size: 12px;
+       }
+
+       .newsletter form {
+           margin-top: 20px;
+       }
+
+       .newsletter .container {
+           padding: 50px 0px;
+       }
+   }
+
+   @media (max-width: 450px) {
+
+       .newsletter input[type="email"],
+       .newsletter button {
+           width: 100%;
+           height: 60px;
+           margin: 0px 20px;
+       }
+
+       .newsletter button {
+           font-size: 16px;
+       }
+
+       .newsletter input[type="email"] {
+           font-size: 12px;
+       }
+
+       .newsletter h2 {
+           font-size: 30px;
+       }
+
+       .newsletter #newspara {
+           font-size: 8px;
+           padding: 0px 30px;
+       }
+
+       .newsletter form {
+           margin-top: 20px;
+       }
+
+       .newsletter .container {
+           padding: 50px 0px;
+           border-radius: 30px;
+       }
+   }

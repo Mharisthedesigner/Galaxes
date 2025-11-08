@@ -1,0 +1,273 @@
+   /*---------------------Roots-----------------*/
+
+   :root {
+       ---yellow: #fec126;
+       ---white: #ffffff;
+       ---black: #18161b;
+       ---lightgray: #c0c0c0;
+       ---paragraphcolor: #565656;
+   }
+
+   /*---------------------Roots-----------------*/
+
+   .servicepage .container {
+       display: flex;
+       align-items: center;
+       justify-content: space-between;
+   }
+
+   .servicepage #col2 {
+       margin-top: 50px;
+   }
+
+   .servicepage .container .box {
+       width: 500px;
+       background-color: var(---white);
+       box-shadow: 0px 0px 20px #18161b3b;
+       border-radius: 20px;
+       padding-bottom: 20px;
+   }
+
+   .servicepage .container .box .data .image {
+       width: 100%
+   }
+
+   .servicepage .container .box .data .image img {
+       width: 100%;
+       border-radius: 20px;
+   }
+
+   .servicepage .container .box .data .text {
+       margin: 20px;
+   }
+
+   .servicepage .container .box .data .text h1 {
+       font-size: 30px;
+       color: var(---black);
+   }
+
+   .servicepage .container .box .data .text ul {
+       margin-left: 20px;
+       margin-top: 10px;
+   }
+
+   .servicepage .container .box .data .text ul li {
+       font-size: 20px;
+       line-height: 35px;
+   }
+
+   .servicepage .container .box .data .text .time {
+       display: flex;
+       align-items: center;
+       font-size: 16px;
+       color: var(---yellow);
+       font-weight: 500;
+   }
+
+   .servicepage .container .box .data .text .time i {
+       display: flex;
+       align-items: center;
+       justify-content: center;
+   }
+
+   .servicepage .container .box .data .text .time span {
+       margin-left: 5px;
+   }
+
+   .servicepage .container .box .data .text button {
+       color: var(---black);
+       font-size: 16px;
+       font-weight: 600;
+       background-color: transparent;
+       display: flex;
+       align-items: center;
+       cursor: pointer;
+       margin-top: 10px;
+   }
+
+   .servicepage .container .box .data .text button:hover {
+       color: var(---yellow);
+   }
+
+   .servicepage .container .box .data .text button i {
+       display: flex;
+       align-items: center;
+       justify-content: center;
+   }
+
+
+
+
+
+
+
+
+   @media (max-width:1880px) {
+       .servicepage .container .box {
+           width: 450px;
+       }
+
+       .servicepage .container .box .data .text p {
+           font-size: 13px;
+           line-height: 30px;
+       }
+
+       .servicepage .container .box .data .text h1 {
+           font-size: 25px;
+           color: var(---black);
+       }
+
+       .servicepage .container .box .data .text button {
+           color: var(---black);
+           font-size: 12px;
+           font-weight: 600;
+           background-color: transparent;
+           display: flex;
+           align-items: center;
+           cursor: pointer;
+           margin-top: 10px;
+       }
+
+       .servicepage .container .box .data .text .time {
+           display: flex;
+           align-items: center;
+           font-size: 16px;
+           color: var(---yellow);
+           font-weight: 500;
+       }
+   }
+
+
+   @media (max-width:1500px) {
+       .servicepage .container {
+           justify-content: space-evenly;
+       }
+
+       .servicepage .container .box {
+           width: 400px;
+       }
+
+       .servicepage .container .box .data .text p {
+           font-size: 11px;
+           line-height: 30px;
+       }
+
+       .servicepage .container .box .data .text h1 {
+           font-size: 25px;
+           color: var(---black);
+       }
+
+       .servicepage .container .box .data .text ul li {
+           font-size: 18px;
+           line-height: 30px;
+       }
+   }
+
+   @media (max-width:1366px) {
+       .servicepage .container .box {
+           width: 350px;
+       }
+
+       .servicepage .container .box .data .text p {
+           font-size: 10px;
+           line-height: 30px;
+           width: 100%;
+       }
+
+       .servicepage .container .box .data .text h1 {
+           font-size: 20px;
+           color: var(---black);
+       }
+
+       .servicepage .container .box .data .text ul li {
+           font-size: 16px;
+           line-height: 30px;
+       }
+   }
+
+   @media (max-width:1120px) {
+       .servicepage .container {
+           flex-wrap: wrap;
+           justify-content: center;
+       }
+
+       .servicepage #col2 {
+           margin-top: 30px;
+       }
+
+       .servicepage .container .box {
+           width: 350px;
+           margin: 15px;
+       }
+
+       .servicepage .container .box .data .text p {
+           font-size: 10px;
+           line-height: 30px;
+           width: 100%;
+       }
+
+       .servicepage .container .box .data .text h1 {
+           font-size: 20px;
+           color: var(---black);
+       }
+
+       .servicepage .container .box .data .text .time {
+           display: flex;
+           align-items: center;
+           font-size: 12px;
+           color: var(---yellow);
+           font-weight: 500;
+       }
+   }
+
+   @media (max-width:690px) {
+       .servicepage .container {
+           flex-wrap: wrap;
+           justify-content: center;
+       }
+
+       .servicepage #col2 {
+           margin-top: 20px;
+       }
+
+       .servicepage .container .box {
+           width: 500px;
+           margin: 0px;
+           padding-bottom: 10px;
+       }
+
+       .servicepage .container .box .data .text p {
+           font-size: 8px;
+           line-height: 25px;
+           width: 100%;
+       }
+
+       .servicepage .container .box .data .text h1 {
+           font-size: 16px;
+           color: var(---black);
+       }
+   }
+
+   @media (max-width:800px) {
+       .servicepage .container {
+           flex-wrap: wrap;
+           justify-content: center;
+       }
+
+       .servicepage .container .box {
+           width: 300px;
+           margin: 15px;
+           padding-bottom: 10px;
+       }
+
+       .servicepage .container .box .data .text p {
+           font-size: 8px;
+           line-height: 25px;
+           width: 100%;
+       }
+
+       .servicepage .container .box .data .text h1 {
+           font-size: 16px;
+           color: var(---black);
+       }
+   }

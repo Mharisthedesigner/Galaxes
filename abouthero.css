@@ -1,0 +1,365 @@
+   /*---------------------Roots-----------------*/
+
+   :root {
+       ---yellow: #fec126;
+       ---white: #ffffff;
+       ---black: #18161b;
+       ---lightgray: #c0c0c0;
+       ---paragraphcolor: #565656;
+   }
+
+   /*---------------------Roots-----------------*/
+
+
+   .abouthero {
+       margin-top: 0px;
+       background-image: url(img/aboutpagehero.jpg);
+       background-repeat: no-repeat;
+       background-position: center;
+       background-size: cover;
+       height: 300px;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+   }
+
+   .abouthero .container {
+       display: flex;
+       align-items: center;
+       justify-content: center;
+   }
+
+   .abouthero .container h1 {
+       color: var(---white);
+       font-size: 70px;
+   }
+
+   .about3 {
+       background-image: url(img/about3.jpg);
+       background-position: center;
+       background-size: cover;
+       background-repeat: no-repeat;
+       height: 500px;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+   }
+
+   .about3 .container {
+       display: flex;
+       align-items: center;
+       justify-content: space-evenly;
+   }
+
+   .about3 .container .box {
+       width: 800px;
+       height: 320px;
+       backdrop-filter: blur(20px);
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       border: 3px solid #ffffff4b;
+       border-radius: 30px;
+       margin: 0px 20px;
+   }
+
+   .about3 .container .box .data {
+       text-align: center;
+   }
+
+   .about3 .container .box .data h1 {
+       font-size: 45px;
+       color: var(---white);
+   }
+
+   .about3 .container .box .data p {
+       color: var(---white);
+       font-size: 18px;
+       line-height: 35px;
+       margin-top: 10px;
+   }
+
+   .aboutpage .container {
+       display: flex;
+       align-items: center;
+       justify-content: space-evenly;
+   }
+
+   .aboutpage .container .text h1 {
+       font-size: 70px;
+   }
+
+   .aboutpage .container .text #aboutpara {
+       font-size: 18px;
+       line-height: 40px;
+   }
+
+   .aboutpage .container .image {
+       width: 50%;
+   }
+
+   .aboutpage .container .image img {
+       width: 100%;
+   }
+
+
+
+
+
+
+
+   @media (max-width:1880px) {
+       .about3 .container .box {
+           width: 700px;
+           height: 320px;
+           margin: 0px 20px;
+       }
+   }
+
+   @media (max-width:1560px) {
+       .about3 .container .box {
+           width: 600px;
+           height: 320px;
+           margin: 0px 10px;
+       }
+
+       .aboutpage .container .text h1 {
+           font-size: 80px;
+       }
+
+       .aboutpage .container .text #aboutpara {
+           font-size: 16px;
+           line-height: 35px;
+       }
+   }
+
+   @media (max-width:1280px) {
+       .about3 .container .box {
+           width: 500px;
+           height: 250px;
+           margin: 0px 10px;
+       }
+
+       .about3 .container .box .data h1 {
+           font-size: 35px;
+           color: var(---white);
+       }
+
+       .about3 .container .box .data p {
+           color: var(---white);
+           font-size: 12px;
+           line-height: 30px;
+           margin-top: 10px;
+       }
+
+       .about3 {
+           height: 400px;
+       }
+
+       .aboutpage .container .text h1 {
+           font-size: 70px;
+       }
+
+       .aboutpage .container .text #aboutpara {
+           font-size: 14px;
+           line-height: 30px;
+       }
+   }
+
+   @media (max-width:1080px) {
+       .about3 .container .box {
+           width: 400px;
+           height: 200px;
+           margin: 0px 10px;
+       }
+
+       .about3 .container .box .data h1 {
+           font-size: 35px;
+           color: var(---white);
+       }
+
+       .about3 .container .box .data p {
+           color: var(---white);
+           font-size: 11px;
+           line-height: 30px;
+           margin-top: 10px;
+       }
+
+       .about3 {
+           height: 300px;
+       }
+
+       .aboutpage .container .text h1 {
+           font-size: 60px;
+       }
+
+       .aboutpage .container .text #aboutpara {
+           font-size: 12px;
+           line-height: 30px;
+       }
+   }
+
+   @media (max-width:1000px) {
+       .aboutpage .container .text h1 {
+           font-size: 60px;
+       }
+
+       .aboutpage .container .text #aboutpara {
+           font-size: 10px;
+           line-height: 25px;
+       }
+   }
+
+   @media (max-width:850px) {
+       .aboutpage .container {
+           display: block;
+       }
+
+       .aboutpage .container .image {
+           width: 100%;
+       }
+
+       .aboutpage .container .text h1 {
+           font-size: 100px;
+       }
+
+       .aboutpage .container .text #aboutpara {
+           font-size: 20px;
+           line-height: 40px;
+       }
+
+       .about3 .container {
+           display: block;
+           width: 100%;
+       }
+
+       .about3 .container .box {
+           width: 100%;
+           height: 200px;
+           margin: 10px 0px;
+       }
+
+       .about3 .container .box .data h1 {
+           font-size: 35px;
+           color: var(---white);
+       }
+
+       .about3 .container .box .data p {
+           color: var(---white);
+           font-size: 11px;
+           line-height: 30px;
+           margin-top: 10px;
+       }
+
+       .about3 {
+           height: auto;
+       }
+
+       .about .container {
+           display: block;
+       }
+   }
+
+   @media (max-width:768px) {
+
+       .aboutpage .container .text h1 {
+           font-size: 80px;
+       }
+
+       .aboutpage .container .text #aboutpara {
+           font-size: 16px;
+       }
+   }
+
+   @media (max-width:600px) {
+
+       .aboutpage .container .text h1 {
+           font-size: 60px;
+       }
+
+       .aboutpage .container .text #aboutpara {
+           font-size: 14px;
+           line-height: 30px;
+       }
+   }
+
+   @media (max-width:550px) {
+
+       .aboutpage .container .text h1 {
+           font-size: 50px;
+       }
+
+       .aboutpage .container .text #aboutpara {
+           font-size: 12px;
+           line-height: 30px;
+       }
+   }
+
+   @media (max-width:500px) {
+       .abouthero .container h1 {
+           color: var(---white);
+           font-size: 50px;
+       }
+   }
+
+   @media (max-width:450px) {
+
+       .aboutpage .container .text h1 {
+           font-size: 40px;
+       }
+
+       .aboutpage .container .text #aboutpara {
+           font-size: 10px;
+           line-height: 25px;
+       }
+   }
+
+   @media (max-width:400px) {
+       .aboutpage .container .text h1 {
+           font-size: 50px;
+       }
+
+       .aboutpage .container .text #aboutpara {
+           font-size: 9px;
+           line-height: 25px;
+           padding-right: 20px;
+       }
+
+       .abouthero .container h1 {
+           color: var(---white);
+           font-size: 30px;
+       }
+
+       .abouthero {
+           height: 150px;
+       }
+
+       .about3 .container .box {
+           width: 100%;
+           height: 200px;
+           margin: 10px 0px;
+           border-radius: 20px;
+       }
+
+       .about3 .container .box .data h1 {
+           font-size: 30px;
+           color: var(---white);
+       }
+
+       .about3 .container .box .data p {
+           color: var(---white);
+           font-size: 10px;
+           line-height: 25px;
+           margin-top: 5px;
+       }
+
+       .about3 {
+           height: auto;
+       }
+   }
+
+   @media (max-width:350px) {
+       .about3 .container .box .data p {
+           font-size: 9px;
+       }
+   }
